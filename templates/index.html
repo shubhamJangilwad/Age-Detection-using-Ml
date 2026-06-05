@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Age Detection</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>Real-Time Age Detection</h1>
+    <p class="info">
+      <strong>This model uses a CNN trained on the UTKFace dataset with an average accuracy of ±8 years.</strong><br><br>
+      Click "Start Camera" and then "Capture" to predict your age.
+    </p>
+
+    <div class="controls">
+      <button onclick="startCamera()">Start Camera</button>
+      <button onclick="capturePhoto()">Capture</button>
+    </div>
+
+    <div class="video-wrapper">
+      <video id="video" autoplay playsinline></video>
+      <canvas id="canvas" style="display:none;"></canvas>
+    </div>
+
+    <div id="result" class="result-box"></div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
+
+body {
+  margin: 0;
+  background: #1a1a2e;
+  color: #e4e4f0;
+  font-family: 'Share Tech Mono', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  max-width: 600px;
+  padding: 20px;
+  animation: fadeIn 1.5s ease;
+}
+
+h1 {
+  font-size: 2.8em;
+  color: #ff4ecd;
+  text-shadow: 0 0 15px #ff4ecd;
+  margin-bottom: 10px;
+}
+
+.info {
+  margin-bottom: 25px;
+  color: #ccc;
+  font-size: 1.1em;
+}
+
+button {
+  background: transparent;
+  border: 2px solid #ff4ecd;
+  color: #ff4ecd;
+  padding: 10px 25px;
+  font-size: 1em;
+  margin: 0 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #ff4ecd;
+  color: #111;
+  box-shadow: 0 0 12px #ff4ecd;
+}
+
+.video-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+
+video {
+  margin-top: 20px;
+  border: 3px solid #ff4ecd;
+  border-radius: 8px;
+  box-shadow: 0 0 20px #ff4ecd;
+  width: 320px;
+  height: 240px;
+  display: none;
+}
+
+#result {
+  margin-top: 25px;
+  font-size: 1.3em;
+  font-weight: bold;
+  animation: blink 1.2s infinite alternate;
+  color: #00ffcc;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes blink {
+  0% { opacity: 0.8; }
+  100% { opacity: 1; }
+}
